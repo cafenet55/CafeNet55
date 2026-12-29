@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Telegram-style logo: white paper plane on a blue circle. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#2AABEE"
+        android:pathData="M24,0a24,24 0,1 0,0.01 0z" />
+    <group
+        android:scaleX="1.35"
+        android:scaleY="1.35"
+        android:translateX="6.2"
+        android:translateY="7.4">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M9.04,15.31l-0.38,4.32c0.55,0 0.79,-0.24 1.08,-0.53l2.59,-2.48 5.37,3.94c0.99,0.55 1.7,0.26 1.96,-0.92l3.55,-16.63c0.31,-1.44 -0.52,-2 -1.48,-1.65L1.93,9.4C0.5,9.96 0.52,10.82 1.68,11.18l5.32,1.66L19.34,5.1c0.58,-0.39 1.11,-0.17 0.68,0.21L9.04,15.31z" />
+    </group>
+</vector>
