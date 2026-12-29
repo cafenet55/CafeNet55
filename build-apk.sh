@@ -25,7 +25,7 @@ sed 's|<manifest |<manifest package="ir.cafenet55.app" |' \
   --manifest "$OUT/AndroidManifest.xml" \
   --java "$OUT/gen" \
   --min-sdk-version 24 --target-sdk-version 34 \
-  --version-code 9 --version-name 6.3 \
+  --version-code 10 --version-name 1.0 \
   "$OUT/res.zip"
 
 echo "==> Compiling Java"
